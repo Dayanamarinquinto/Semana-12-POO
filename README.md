@@ -1,6 +1,6 @@
 Tarea semana 12
 Dayana Marin Quinto
-Proramación Orientada a Objetos
+Programación Orientada a Objetos
 
 Sistema de Gestión de Biblioteca Digital
 
